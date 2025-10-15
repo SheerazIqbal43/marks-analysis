@@ -1,0 +1,5 @@
+{
+  "name": "Marks Master",
+  "description": "An interactive web application to input student marks, categorize them into predefined ranges, and visualize the distribution with summary statistics and charts.",
+  "requestFramePermissions": []
+}
